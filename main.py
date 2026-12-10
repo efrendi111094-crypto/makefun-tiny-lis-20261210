@@ -10,10 +10,7 @@ for _ in range(int(s[0])):
     a = []
     for x in map(int, s[i:i + n]):
         j = b(a, x)
-        if j < len(a):
-            a[j] = x
-        else:
-            a.append(x)
+        a[j:j + 1] = [x]
     i += n
     o.append(str(len(a)))
 os.makedirs('/output', exist_ok=True)
